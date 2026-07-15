@@ -1,0 +1,6 @@
+{
+  "name": "PrimeNest Realty",
+  "description": "A multi-million dollar luxury real estate agency presenting premium apartments, penthouses, villas, and commercial spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
